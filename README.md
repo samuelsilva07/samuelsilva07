@@ -1,13 +1,9 @@
 # Seja bem-vindo! 👋
 
-## 👨🏾‍💻 Sobre mim 
-Olá! Meu nome é Samuel Silva, e sou estudante do 4º período de Ciência da Computação na Universidade Federal Rural do Rio de Janeiro **(UFRRJ)**. Além disso, sou movido pela resolução de problemas reais através de códigos bem estruturados e eficientes.
+## 👨🏾‍💻 Sobre mim
+Olá! Sou Samuel Silva, estudante do 4º período de Ciência da Computação na Universidade Federal Rural do Rio de Janeiro **(UFRRJ)**, movido pela resolução de problemas reais por meio de código bem estruturado e eficiente. Durante minha trajetória acadêmica, desenvolvi projetos práticos em setores fundamentais da Computação, com destaque para Desenvolvimento Web (HTML, CSS e JavaScript), Análise de Dados (Python, NumPy, Pandas e Matplotlib) e Desenvolvimento de Software (C e Java).
 
-Ao longo da minha trajetória acadêmica, desenvolvi projetos práticos em setores fundamentais da Computação, com destaque para **Desenvolvimento Web** (HTML, CSS, JavaScript), **Análise de Dados** (Python, NumPy, Pandas, Matplotlib) e **Estruturas de Dados/Sistemas** (C, Python, Java e UML).
-
-## 🎯 Foco atual: Engenharia de Software
-
-Atualmente, foco meus estudos no aprimoramento em **Desenvolvimento de Software**, aprofundando-me em **Orientação a Objetos**, **Design Patterns** e no ecossistema **Java**. Meu objetivo profissional é unir essa base acadêmica sólida com oportunidades de mercado, contribuindo em projetos desafiadores e gerando soluções eficientes para o mundo real.
+Atualmente, direciono meus estudos para o **Desenvolvimento Full Stack**, focando na arquitetura de aplicações web, Spring Boot e bancos de dados, enquanto consolido boas práticas em Engenharia de Software, utilizando **Java**. Meu objetivo profissional é aplicar essa base técnica em oportunidades de mercado, colaborando em projetos desafiadores para entregar soluções escaláveis e de alto impacto.
 
 ## 💡 Linguagens/Tecnologias
 
