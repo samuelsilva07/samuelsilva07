@@ -36,7 +36,7 @@ Atualmente, direciono meus estudos para o **Desenvolvimento Full Stack**, focand
 ## 📊 Minhas estatísticas
 
 <div width="300px">
-  <img height="170em" src="https://github-readme-stats-fast.vercel.app/api?username=samuelsilva07&show_icons=true&theme=dark&bg_color=161616&icon_color=0088FF&ring_color=00CC66&border_color=e1e1e1ae"/> <img height="170em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=samuelsilva07&theme=dark&layout=compact&bg_color=161616&border_color=e1e1e1ae"/>
+  <img height="170em" src="https://github-readme-stats-fast.vercel.app/api?username=samuelsilva07&show_icons=true&theme=dark&bg_color=161616&icon_color=0088FF&ring_color=00CC66&border_color=e1e1e1ae"/> <img height="170em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=samuelsilva07&theme=dark&layout=compact&bg_color=161616&border_color=e1e1e1ae&langs_count=8"/>
 </div>
 
 ## ✉️ Converse comigo!
