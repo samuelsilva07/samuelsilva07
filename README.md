@@ -3,19 +3,19 @@
 ## 👨🏾‍💻 Sobre mim
 Olá! Sou Samuel Silva, estudante do 4º período de Ciência da Computação na Universidade Federal Rural do Rio de Janeiro **(UFRRJ)**, movido pela resolução de problemas reais por meio de código bem estruturado e eficiente. Durante minha trajetória acadêmica, desenvolvi projetos práticos em setores fundamentais da Computação, com destaque para Desenvolvimento Web (HTML, CSS e JavaScript), Análise de Dados (Python, NumPy, Pandas e Matplotlib) e Desenvolvimento de Software (C e Java).
 
-Atualmente, direciono meus estudos para o **Desenvolvimento Full Stack**, focando na arquitetura de aplicações web, Spring Boot e bancos de dados, enquanto consolido boas práticas em Engenharia de Software, utilizando **Java**. Meu objetivo profissional é aplicar essa base técnica em oportunidades de mercado, colaborando em projetos desafiadores para entregar soluções escaláveis e de alto impacto.
+Atualmente, direciono meus estudos para o **Desenvolvimento Back End**, focando na arquitetura de aplicações web, Spring Boot e bancos de dados, enquanto consolido boas práticas em Engenharia de Software, utilizando **Java**. Meu objetivo profissional é aplicar essa base técnica em oportunidades de mercado, colaborando em projetos desafiadores para entregar soluções escaláveis e de alto impacto.
 
 ## 💡 Linguagens/Tecnologias
 
 <div>
 
-  ### Desenvolvimento Web
+  ### Desenvolvimento Front End
   
   <img alt="logo-html5" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height=40/>
   <img alt="logo-css3" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height=40/>
   <img alt="logo-javascript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height=40/>
 
-  ### Desenvolvimento de Software
+  ### Desenvolvimento Back End
   
   <img alt="logo-java" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height=40/>
   <img alt="logo-spring" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" height=40/>  
@@ -31,6 +31,7 @@ Atualmente, direciono meus estudos para o **Desenvolvimento Full Stack**, focand
   ### Ferramentas
   
   <img alt="logo-git" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height=40/>
+<img alt="logo-docker" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height=40/>
 </div>
 
 ## 📊 Minhas estatísticas
